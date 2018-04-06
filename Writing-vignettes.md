@@ -19,3 +19,7 @@ Typically, a design vignette will contain three sections:
 
   - Diagnosis
     The diagnosis of a design can be computationally intensive - to work around that, the `designs` package masks the default implmentation of `diagnose_design` - becuase designs `Depends: DeclareDesign` this should work regardless of package loading orders.  This will generate an `RDS` file that should be checked in to git in order to keep build times reasonable.
+
+# Extra packages
+
+Some designs may need extra packages. Add the extra to "Enhances" in the DESCRIPTION, and in the test use `skip_if_not_installed`. In the actual template, use `package::fun` to access it - do not attach the package.
