@@ -6,14 +6,14 @@ Typically, a design vignette will contain three sections:
 
     To test:
 
-    designs:::template_default_args_text(my_template)
+`    designs:::template_default_args_text(my_template)`
   
   - Template body
     The "body" of a template, where the steps and design are declared. Typically used via `template_text()` - which uses the code between `{{{` and `}}}`
 
     To test:
 
-    designs:::template_text(my_template)
+`    designs:::template_text(my_template)`
 
 
 
